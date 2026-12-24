@@ -1,0 +1,9 @@
+# Streamlit ayarları (uygulama proje klasöründen çalıştırıldığında okunur).
+
+[browser]
+# Kullanım istatistiklerini Streamlit'in sunucusuna gönderme.
+gatherUsageStats = false
+
+[client]
+# Sunumda dikkat dağıtmasın: üstteki "Deploy" düğmesini ve geliştirici menüsünü gizle.
+toolbarMode = "minimal"

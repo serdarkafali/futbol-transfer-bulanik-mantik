@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+*.egg-info/
+
+# Araç önbellekleri
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Ham veri (Kaggle'dan indirilir, ~1 GB). İşlenmiş veri depoda tutulur.
+data/raw/
